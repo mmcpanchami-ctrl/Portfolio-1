@@ -1,0 +1,5 @@
+# Netlify picks up 404.html automatically.
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Robots-Tag = "noindex"
